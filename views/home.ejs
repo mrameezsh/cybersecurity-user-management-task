@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>User Management - <%= mode %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>User Management System</h1>
+    <p class="badge"><%= mode %></p>
+    <% if (message) { %><p class="message"><%= message %></p><% } %>
+
+    <% if (user) { %>
+      <p>You are logged in as <strong><%= user.username %></strong>.</p>
+      <a class="button" href="/profile">Profile</a>
+      <a class="button" href="/logout">Logout</a>
+    <% } else { %>
+      <a class="button" href="/signup">Signup</a>
+      <a class="button" href="/login">Login</a>
+    <% } %>
+  </main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "cybersecurity-user-management-task",
+  "version": "1.0.0",
+  "description": "Mock User Management System for cybersecurity assessment and hardening task.",
+  "main": "secure-server.js",
+  "scripts": {
+    "start": "node secure-server.js",
+    "start:secure": "node secure-server.js",
+    "start:vulnerable": "node vulnerable-server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-session": "^1.18.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^5.1.7",
+    "validator": "^13.15.35",
+    "winston": "^3.19.0"
+  }
+}
